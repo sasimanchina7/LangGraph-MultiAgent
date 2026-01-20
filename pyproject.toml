@@ -1,0 +1,22 @@
+[project]
+name = "realagent"
+version = "0.1.0"
+description = "LangGraph based agent workflow"
+readme = "README.md"
+requires-python = ">=3.10"
+
+dependencies = [
+    "langgraph",
+    "langchain",
+    "langchain-openai",
+    "pydantic",
+    "python-dotenv"
+]
+
+[tool.uv]
+dev-dependencies = [
+    "pytest",
+    "ruff",
+    "black",
+    "ipykernel"
+]
